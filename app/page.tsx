@@ -13,7 +13,7 @@ export default function Home() {
           <li>7 etapas, com volta às anteriores antes do envio</li>
           <li>O andamento fica salvo neste navegador</li>
         </ul>
-        <p className="hero-note">As respostas são usadas somente pelo Grupo SegPartners para melhorar os serviços prestados às corretoras parceiras.</p>
+        
       </div>
       <InviteSurvey />
     </main>
