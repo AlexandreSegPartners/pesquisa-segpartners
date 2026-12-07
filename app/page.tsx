@@ -13,7 +13,6 @@ export default function Home() {
           <li>7 etapas, com volta às anteriores antes do envio</li>
           <li>O andamento fica salvo neste navegador</li>
         </ul>
-        <p className="hero-note"></p>
       </div>
       <InviteSurvey />
     </main>
